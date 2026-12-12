@@ -14,11 +14,7 @@ hyphenation differences (e.g. "well-lit" vs "well lit") are NOT detected
 ## What This Does NOT Catch
 Terms not in the config file. If working inside a novel repo that has a
 structural story bible, `invented-terms.txt` can be seeded from the
-bible's character/place/object names — see the engine hook below.
+bible's character/place/object names.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit invented-term-consistency <chapter>`. If a
-structural bible exists, `scriptorium prose seed-terms` can generate a
-starting `invented-terms.txt` from it (see Task 21). Otherwise ask the
-author for their canon list and scan manually.
+## Running the Audit
+Ask the author for their canon list (or build one from the story bible's character, place and object names) and scan manually.

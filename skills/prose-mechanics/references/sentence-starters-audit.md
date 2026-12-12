@@ -12,7 +12,5 @@ Runs classified as "other" (proper nouns, adverbs, prepositional phrases,
 etc.) — the classifier only tracks the four listed patterns; broader
 opener variety is a judgment call left to the author.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit sentence-starters <chapter>`. Otherwise scan
-paragraph openers by eye for repeated patterns.
+## Running the Audit
+Scan paragraph openers by eye for repeated patterns.

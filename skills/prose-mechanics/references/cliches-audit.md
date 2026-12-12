@@ -1,7 +1,7 @@
 # Clichés Audit Reference
 
-List-based detection of well-worn phrases (curated list mirrored here for
-the no-engine path), judged in-session for whether the usage is genuinely
+List-based detection of well-worn phrases (curated list
+below), judged in-session for whether the usage is genuinely
 tired or deliberately, ironically, or idiomatically fine.
 
 ## What This Catches
@@ -41,6 +41,4 @@ Redundancies not on the list ("reversed back") are left to session
 judgment.
 
 ## Judgment Protocol
-Run `scriptorium prose prepare cliches <chapter>`, judge each candidate,
-then `submit-findings`. Without the engine, scan for the listed phrases
-plus any other tired constructions by eye.
+Scan for the listed phrases plus any other tired constructions, and judge each candidate in context.

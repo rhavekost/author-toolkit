@@ -11,8 +11,5 @@ the POV character acting on knowledge they haven't yet learned.
 Legitimate close-third inference from observable behavior — inferring
 emotion from action is not head-hopping.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose prepare pov-consistency <chapter>`, judge per the
-embedded instructions, then `submit-findings`. Otherwise apply the same
-judgment directly while reading.
+## Running the Audit
+Apply the judgment above directly while reading.

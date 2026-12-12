@@ -27,6 +27,9 @@ Scenes that lack clear goal-conflict-outcome feel "soft" or "meandering."
 - Could this chapter be cut without losing plot? If yes, consider combining or cutting.
 
 ### Act-Level
+
+*Beat names such as "fun and games", "bad guys close in" and "dark night of the soul" come from Blake Snyder's* Save the Cat! *(2005).*
+
 **Act I (0-25%)**
 - Ordinary world established?
 - Inciting incident by 10-12%?

@@ -1,5 +1,15 @@
 # Writing Skills for Claude Code
 
+> **Further development is at KostLabs.** These skills now live in the KostLabs skills
+> marketplace: **https://github.com/kost-labs/skills**. New versions ship there:
+>
+> ```
+> /plugin marketplace add kost-labs/skills
+> /plugin install author@kostlabs
+> ```
+>
+> This repo stays up so existing installs keep working, but it won't get new features.
+
 A Claude Code plugin with specialized skills for fiction and narrative nonfiction authors.
 
 ## Session Continuity

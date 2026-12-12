@@ -120,12 +120,6 @@ Notes: two one-word fragments break the drone. The final sentence keeps the long
 
 Five short sentences, narrow band—but in a high-tension dialogue beat, this rhythm is doing work. Mechanical detection would flag it; judgment leaves it alone. Note the flag for the author and explain why it might be intentional.
 
-## Engine Hook
+## Running the Audit
 
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit sentence-variance <chapter>`. The engine implements
-detection pattern #1 only (narrow-band runs, ±3 words) as a fast deterministic
-pass; patterns #2-5 above (std-dev targets, chapter-scale flatness, mechanical
-alternation) are for conversational/manual application when working without
-the engine, or as additional judgment on top of the engine's findings.
-Otherwise apply the detection patterns above by eye.
+Apply the detection patterns above by eye: narrow-band runs first, then the std-dev targets, chapter-scale flatness and mechanical alternation.

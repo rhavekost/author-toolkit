@@ -216,7 +216,7 @@ If the author explicitly asks you to continue past a stopping point, fine—but 
 
 Chapter 1: "You know that feeling of finishing a 'productive' day without accomplishing anything important? That's your brain telling you something's off."
 
-Chapter 4: "Empirical research demonstrates that individuals who engage in time-blocking methodologies exhibit significantly higher levels of task completion and subjective productivity (Chen et al., 2019)."
+Chapter 4: "Empirical research demonstrates that individuals who engage in time-blocking methodologies exhibit significantly higher levels of task completion and subjective productivity (Chen et al., 2019)." *(invented citation, for illustration only)*
 
 **Consistent voice (both conversational):**
 
@@ -250,8 +250,8 @@ EXERCISE: Block Your First Deep Work Session
 Choose one morning this week (not your busiest day—start manageable).
 1. Identify your most important task
 2. Block 90 minutes using the protocol from Chapter 3
-3. Practice saying it out loud three times before the actual conversation
-4. Deliver the boundary
+3. Tell anyone who needs to know that you're unavailable for that block
+4. Do the session: no email, no chat, phone in another room
 5. Journal: What happened? How did you feel? What would you do differently?
 ```
 
@@ -277,7 +277,7 @@ Choose one morning this week (not your busiest day—start manageable).
 
 This skill's diagnostic modes (reveal-engineering plant/payoff gaps,
 metaphor-consistency checks, reader-journey audits) conform to
-`../../references/finding-schema.json`: `audit` = the mode
+the shared finding format: `audit` = the mode
 name, `technique` = the specific craft element (e.g. "Reveal plant without
 payoff"), `severity`, `location`, `issue`, `confidence: "judgment"`,
 `exemplar` optional. Exercise-design and transformation-arc scaffolding

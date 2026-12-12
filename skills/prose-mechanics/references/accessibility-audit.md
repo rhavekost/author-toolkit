@@ -165,8 +165,6 @@ Flag: "hedonic treadmill," "affective forecasting," "impact bias" — three fiel
 
 Notes: each term is introduced with a one-clause definition. After this paragraph the author can use the terms freely.
 
-## Engine Hook
+## Running the Audit
 
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit readability <chapter>`. Otherwise apply the detection patterns above by
-eye.
+Apply the detection patterns above by eye.

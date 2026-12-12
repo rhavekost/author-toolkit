@@ -23,7 +23,7 @@ Every thriller needs time pressure. Examples:
 Tension comes from what characters (and readers) know:
 - **Dramatic irony**: Reader knows bomb location, characters don't
 - **Shared mystery**: Neither reader nor character knows the mole's identity
-- **Character secrets**: David knows things Grace doesn't (and vice versa)
+- **Character secrets**: The hero knows things their partner doesn't (and vice versa)
 
 ### Threat Escalation
 Each act should increase:
@@ -68,7 +68,7 @@ Good spy fiction doesn't let protagonists off easy:
 - Necessary lies should damage relationships
 - The "greater good" argument should be tested, not assumed
 
-## Example: Identity Conflict Thriller
+## Example: Divided-Loyalty Thriller
 
 ### Dual Identity Tension
 Develop internal conflict through:
@@ -80,13 +80,13 @@ Develop internal conflict through:
 ### Cultural Complexity
 Background and setting should inform character dynamics:
 - Character histories should inform their reactions and assumptions
-- "Helping" narratives should be examined, not assumed
+- Outsiders' assumptions about the community should be tested, not taken as true
 - Historical tensions can drive current distrust
 
 ### Setting as Character
 The setting should be specific enough to feel real:
 - Specific neighborhoods and their characteristics
-- Traffic patterns that affect plot timing
+- Distances and travel times that constrain plot timing
 - Sensory palette: smells, sounds, atmosphere
 - Social contrasts and tensions
 - Community dynamics

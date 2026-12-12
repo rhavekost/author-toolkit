@@ -79,7 +79,7 @@ Each mode has a defined end. Stop at it. Do not auto-advance to the other mode, 
 ## Finding Format
 
 Audit-mode output (missing/misplaced landmark beats, signpost gaps)
-conforms to `../../references/finding-schema.json`: `audit` =
+conforms to the shared finding format: `audit` =
 "story-structure-audit", `technique` = the specific landmark or signpost
 involved (e.g. "Weiland Midpoint" or "Bell Pinch Point 1"), `severity`,
 `location` (chapter-level if no single line applies — use line 1 of the

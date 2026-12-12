@@ -86,7 +86,7 @@ Each mode has a defined end. Stop at it. Do not auto-advance to the next mode, d
 
 Audit, Conformance, and Ensemble mode output (diagnostic — cliché flags,
 drift flags, cast-balance gaps) conforms to
-`../../references/finding-schema.json`: `audit` = the mode
+the shared finding format: `audit` = the mode
 name ("archetype-audit", "archetype-conformance", "archetype-ensemble"),
 `technique` = the specific archetype pattern involved (e.g. "Mentor
 archetype cliché" or "Trickster/Shadow cast overlap"), `severity`,
