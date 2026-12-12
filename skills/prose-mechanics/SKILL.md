@@ -66,28 +66,19 @@ Load only the reference file matching the currently invoked audit. Do not preloa
 
 ## Finding Format
 
-Every audit emits findings conforming to `../../references/finding-schema.json`:
+Every audit emits findings conforming to the shared finding format:
 `audit`, `technique`, `severity` (note/suggestion/warning), `location`
 (file/line/quote), `issue`, `exemplar` (optional), `confidence`
 (deterministic/judgment). Render findings grouped by severity, resolving
 any `exemplar` reference against `references/exemplars/<ref>.md`.
 
-## Engine Hook
+## Running Audits
 
-Before running any audit, check `command -v scriptorium`. If it succeeds:
-- **Deterministic audits:** run `scriptorium prose audit <name> <chapter>`
-  and treat its JSON as authoritative — do not re-derive findings by hand.
-- **Hybrid audits:** run `scriptorium prose prepare <name> <chapter>` to
-  get code-detected candidates, judge each per that audit's reference
-  file, then `scriptorium prose submit-findings <state> --findings-file
-  <file>`.
-- **Semantic audits:** run `scriptorium prose prepare <name> <chapter>`
-  (no candidates — pure judgment over the raw chapter), judge per the
-  embedded instructions, then `submit-findings`.
-
-If `scriptorium` is unavailable, perform the audit conversationally using
-the reference file's detection rules directly — this is the audit's full
-specification, not an abbreviated fallback.
+Perform each audit conversationally using its reference file's detection
+rules directly; the reference file is the audit's full specification.
+**Deterministic** audits are rule-based counts and patterns: apply the rules
+exactly and report every match. **Hybrid** audits detect candidates by rule,
+then judge each one. **Semantic** audits are pure judgment over the chapter.
 
 ## Workflow
 

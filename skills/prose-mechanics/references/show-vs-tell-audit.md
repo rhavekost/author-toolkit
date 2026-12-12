@@ -11,8 +11,5 @@ are named rather than dramatized.
 Correctly summarized emotion at minor beats — telling is often the right
 pacing choice, and flagging every instance would be noise, not signal.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose prepare show-vs-tell <chapter>`, judge per the embedded
-instructions, then `submit-findings`. Otherwise apply the same judgment
-directly while reading.
+## Running the Audit
+Apply the judgment above directly while reading.

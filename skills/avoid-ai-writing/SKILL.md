@@ -1,10 +1,10 @@
 ---
 name: avoid-ai-writing
 description: Audit and rewrite content to remove AI writing patterns ("AI-isms"). Use this skill when asked to "remove AI-isms," "clean up AI writing," "edit writing for AI patterns," "audit writing for AI tells," or "make this sound less like AI." Supports a detection-only mode that flags patterns without rewriting.
-version: 3.3.1
 license: MIT
 compatibility: Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required.
 metadata:
+  version: "3.3.1"
   author: Conor Bronsdon
   tags: writing editing voice quality
   agentskills_spec: "1.0"
@@ -485,8 +485,6 @@ The replacement table provides defaults, not mandates. If a flagged word is clea
 
 This skill's detection modes are also registered as the `ai-isms` audit in
 `prose-mechanics`'s roster (audit #19), emitting the same finding contract
-as the other 18 audits. If `command -v scriptorium` succeeds, run
-`scriptorium prose prepare ai-isms <chapter>` for code-detected exact-phrase
-candidates, then judge them plus the full pattern catalog above and submit
-via `scriptorium prose submit-findings`. Standalone invocation of this
+as the other 18 audits: judge the chapter against the full pattern catalog
+above and report findings in that contract. Standalone invocation of this
 skill (outside the prose-mechanics roster) is unchanged.

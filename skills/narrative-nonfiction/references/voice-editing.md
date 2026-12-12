@@ -96,9 +96,9 @@ Does this author use:
 ### Voice Examples
 
 **On-voice:**
-> "You've spent years being the reliable one. The one who says yes. The one who makes everyone comfortable. And you're exhausted.
+> "You've been running on empty for months. Every week you promise yourself next week will be calmer. It won't be, not on its own.
 > 
-> Good news: you're allowed to stop."
+> Here's the good part: you get to decide what changes."
 
 **Off-voice:**
 > "Many individuals find themselves in positions where they consistently prioritize others' needs. This pattern, while perhaps stemming from positive intentions, can lead to burnout. It may be beneficial to consider alternative approaches."

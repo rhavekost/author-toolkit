@@ -13,11 +13,11 @@ Every significant character needs:
 3. **Wound** (backstory): The formative damage that shapes their behavior
 4. **Lie** (false belief): The worldview born from the wound that they must overcome
 
-**Example (Spy Thriller Protagonist):**
-- Want: Stop the terrorist attack
-- Need: Accept he can't compartmentalize his identities
-- Wound: Moral injuries from previous covert work
-- Lie: "I can leave that life completely behind"
+**Example (Detective Protagonist):**
+- Want: Solve the case before the trail goes cold
+- Need: Accept help instead of working alone
+- Wound: A partner was hurt when she ignored backup once before
+- Lie: "Everyone is safer when I handle it myself"
 
 ### Character Arc Types
 

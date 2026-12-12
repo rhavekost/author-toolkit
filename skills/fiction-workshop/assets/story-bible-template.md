@@ -16,7 +16,7 @@
 [2-3 sentence summary of the story's central situation]
 
 ### Thematic Question
-[What question does this book explore? E.g., "Can you serve God through deception?"]
+[What question does this book explore? E.g., "Is loyalty worth the cost of the truth?"]
 
 ### Moral Argument
 [What does the book ultimately argue or suggest about the thematic question?]

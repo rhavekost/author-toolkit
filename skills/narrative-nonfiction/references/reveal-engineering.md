@@ -33,7 +33,7 @@ Unlike fiction plot twists, nonfiction reveals reframe the reader's understandin
 ## Example: The Reframe Reveal
 
 **The Setup**: Reader learns to embrace provocative metaphor/behaviors
-**The Twist**: "Plot Twist: [Reframe of the metaphor]"
+**The Twist**: A chapter that reframes the metaphor
 **The Payoff**: Reader realizes the truth; the provocative frame was permission to act on valid needs
 
 ### Why This Works
@@ -88,7 +88,7 @@ Reader (in exercises) discovers behaviors feel good.
 
 **Technique 5: Ironic Voice**
 Tone that winks at the reader—we both know this isn't really negative.
-> "Congratulations, you monster. You took a lunch break."
+> "Look at you, leaving work on time. Truly scandalous."
 
 ### Phase 3: Peak Dissonance (Chapters 13-15)
 

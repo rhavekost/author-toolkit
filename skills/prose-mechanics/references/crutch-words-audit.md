@@ -12,8 +12,5 @@ tics.
 Anything not on your list. This audit has no universal opinion about which
 words are crutches — that's the point.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit crutch-words <chapter>` (reads `crutch-words.txt`
-from the current directory). Otherwise ask the author for their list and
-scan manually. Missing config file → zero findings, not an error.
+## Running the Audit
+Ask the author for their crutch-word list and scan manually. No list → zero findings, not an error.

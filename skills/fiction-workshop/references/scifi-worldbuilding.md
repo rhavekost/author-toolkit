@@ -97,7 +97,7 @@ Instead of explaining the science:
 > "The thermal expansion coefficient of the alloy means it will fail at 400 degrees. That's why the containment breach happened so quickly."
 
 **Strong:**
-> "Twenty minutes," Chen said, running the numbers again. "That's all we have before the temperature hits critical."
+> "Twenty minutes," Okafor said, running the numbers again. "That's all we have before the temperature hits critical."
 > "Can we cool it faster?"
 > "I know." She didn't look up. "That's why I said twenty minutes and not thirty."
 

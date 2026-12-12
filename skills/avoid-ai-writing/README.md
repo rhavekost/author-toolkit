@@ -8,4 +8,4 @@ Created by Conor Bronsdon, licensed under the MIT License. See the original proj
 
 ## Note
 
-This is a vendored copy included in author-toolkit, with the upstream promotional and token-related content removed. The skill itself and its MIT license attribution are retained unchanged.
+This is a vendored copy, lightly modified: the upstream promotional and token-related content was removed, and a short "Cross-listed as a prose-mechanics audit" section was added. The MIT license and attribution are retained unchanged.

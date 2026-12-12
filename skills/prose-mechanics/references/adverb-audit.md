@@ -13,7 +13,5 @@ correct). In dialogue, adverbs in tags are usually the bigger issue
 (see `dialogue-tags-audit.md`); in narration, they're usually a sign a
 stronger verb exists.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit adverb-audit <chapter>`. Otherwise scan for `-ly`
-words manually, noting dialogue vs. narration context.
+## Running the Audit
+Scan for `-ly` words, noting dialogue vs. narration context.

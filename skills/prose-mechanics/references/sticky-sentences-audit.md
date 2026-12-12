@@ -15,7 +15,5 @@ because content words are diluted by connective tissue.
   multi-line sentences may be split or missed. A future pass could
   reassemble paragraphs before sentence-splitting.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit sticky-sentences <chapter>`. Otherwise estimate
-glue-word density by eye on long sentences.
+## Running the Audit
+Estimate glue-word density by eye on long sentences.

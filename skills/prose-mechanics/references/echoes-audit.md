@@ -14,10 +14,8 @@ without adding meaning.
 - Common function words (the/and/that/...) — excluded by design.
 - Repeats more than 100 words apart — those rarely read as echoes.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit echoes <chapter>` and treat its JSON as
-authoritative. Otherwise scan manually for the pattern above.
+## Running the Audit
+Scan for the pattern above.
 
 ## Worked Example
 **Before:** "The stone wall stood strong. A cold wind crossed the stone yard."

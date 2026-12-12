@@ -14,6 +14,5 @@ unconsciously across a chapter.
   (a chapter about "the ledger" will legitimately say "ledger" often) —
   the audit flags candidates; the author judges relevance.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit frequency <chapter>`. Otherwise count manually.
+## Running the Audit
+Count manually.

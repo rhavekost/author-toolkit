@@ -16,7 +16,5 @@ immediacy in deep POV.
 - Omniscient or distant-POV narration, where filter verbs are often
   correct, not a flaw.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose audit filter-words <chapter>`. Otherwise scan for the
-listed verb forms manually.
+## Running the Audit
+Scan for the listed verb forms.

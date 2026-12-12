@@ -13,8 +13,5 @@ noun.
 Technically-ambiguous pronouns that are clear from context or proximity —
 flagging every technical ambiguity would bury real problems in noise.
 
-## Engine Hook
-If `command -v scriptorium` succeeds, run
-`scriptorium prose prepare pronoun-clarity <chapter>`, judge per the
-instructions embedded in the prepared payload, then `submit-findings`.
-Otherwise apply the same judgment directly while reading.
+## Running the Audit
+Apply the judgment above directly while reading.

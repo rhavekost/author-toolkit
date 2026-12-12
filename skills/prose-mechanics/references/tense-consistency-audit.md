@@ -14,6 +14,4 @@ the judgment step. Ambiguous sentences (no clear tense signal) are never
 classified, so never flagged.
 
 ## Judgment Protocol
-Run `scriptorium prose prepare tense-consistency <chapter>`, judge each
-candidate against narrative intent, then `submit-findings`. Without the
-engine, read for tense drift by eye, remembering dialogue is exempt.
+Read for tense drift, judging each candidate against narrative intent; dialogue is exempt.
